@@ -40,7 +40,6 @@ dependencies:
   internet_connection_checker:
   location:
   geocoding:
-  wakelock:
   url_launcher:
   google_fonts:
   sqflite:
