@@ -42,7 +42,9 @@ Future initAppModule() async {
   instance.registerLazySingleton<AppPreferences>(() => AppPreferences());
 
   instance.registerLazySingleton<InternetConnectionChecker>(
-      () => InternetConnectionChecker());
+        () => InternetConnectionChecker.createInstance(),
+  );
+
   instance.registerLazySingleton<NetworkInfo>(() => NetworkInfoImpl());
 
   instance.registerLazySingleton<DioFactory>(() => DioFactory());

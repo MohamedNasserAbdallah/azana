@@ -55,7 +55,7 @@ class _PillarsScreenState extends State<PillarsScreen> {
               left: 0,
               right: 0,
               child: _dotsindicator(
-                _pageController.hasClients ? _pageController.page?.round() : 0,
+                _pageController.hasClients ? _pageController.page : 0,
               ),
             ),
           ],
@@ -92,7 +92,7 @@ class _PillarsScreenState extends State<PillarsScreen> {
     );
   }
 
-  _dotsindicator(int? dotsindex) {
+  _dotsindicator(double? dotsindex) {
     return DotsIndicator(
       dotsCount: 5,
       position: dotsindex!,

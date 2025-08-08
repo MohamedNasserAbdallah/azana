@@ -13,8 +13,6 @@ class HomeViewModel {
   HomeViewModel();
 
   List<Widget> screens = [
-    const QuranScreen(),
-    const HadithScreen(),
     const PrayerTimingsScreen(),
     const AdhkarScreen(),
     const SettingsScreen(),

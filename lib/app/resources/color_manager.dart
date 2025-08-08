@@ -1,22 +1,22 @@
 import 'package:flutter/material.dart';
 
 class ColorManager {
-  //General
+  // General
   static const Color transparent = Colors.transparent;
-  static const Color white = Color(0xffF8F2E4);
-  static const Color black = Color(0xff213222);
-  static const Color gold = Color(0xffAA8A4B);
-  static const Color error = Color(0xffe61f34); // red color
+  static const Color white = Color(0xFFFDFDFD);        // soft white
+  static const Color black = Color(0xFF1C1C1C);        // off-black
+  static const Color gold = Color(0xFFC9A94B);         // modern soft gold
+  static const Color error = Color(0xFFDC3545);        // warm error red
 
-  //Light Theme Colors
-  static const Color lightBackground = Color(0xffe9f3ec);
-  static const Color lightPrimary = Color(0xffb4b08a);
-  static const Color lightSecondary = Color(0xffdaf5f1);
-  static const Color lightGrey = Color(0xff171414);
+  // Light Theme Colors
+  static const Color lightBackground = Color(0xFFF3F6F4);  // fresh light background
+  static const Color lightPrimary = Color(0xFFA3C9A8);      // calm green
+  static const Color lightSecondary = Color(0xFFE3EFE8);    // pale mint
+  static const Color lightGrey = Color(0xFF7D7D7D);         // medium grey
 
-  //Dark Theme Colors
-  static const Color darkSecondary = Color(0xff4f4c48);
-  static const Color darkBackground = Color(0xff1b0672);
-  static const Color darkPrimary = Color(0xff730917);
-  static const Color darkGrey = Color(0xff9E9E9E);
+  // Dark Theme Colors
+  static const Color darkSecondary = Color(0xFF3A3A3A);     // charcoal
+  static const Color darkBackground = Color(0xFF121820);    // deep navy/blue-black
+  static const Color darkPrimary = Color(0xFF5C8374);       // muted forest green
+  static const Color darkGrey = Color(0xFF8B8B8B);          // lighter grey for dark mode
 }

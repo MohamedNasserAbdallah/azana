@@ -1,4 +1,4 @@
-package com.example.islamic
+package com.azan.islamic
 
 import io.flutter.embedding.android.FlutterActivity
 

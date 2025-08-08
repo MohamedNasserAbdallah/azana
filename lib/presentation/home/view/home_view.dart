@@ -75,35 +75,6 @@ class HomeView extends StatelessWidget {
                         ),
                       )
                     : Container(),
-            appBar: AppBar(
-              backgroundColor: Theme.of(context).primaryColor,
-              title: Text(
-                _viewModel.titles[currentIndex],
-                style: Theme.of(context)
-                    .textTheme
-                    .titleLarge
-                    ?.copyWith(color: ColorManager.gold),
-              ),
-              leading: IconButton(
-                onPressed: () => _scaffoldKey.currentState?.openDrawer(),
-                icon: Icon(
-                  Icons.sort,
-                  size: AppSize.s20.r,
-                ),
-              ),
-              actions: currentIndex == Constants.quranIndex
-                  ? [
-                      IconButton(
-                        icon: const Icon(Icons.search),
-                        onPressed: () {
-                          showSearch(
-                              context: context, delegate: CustomSearch());
-                        },
-                      )
-                    ]
-                  : [],
-            ),
-            drawer: MyDrawer(),
             bottomNavigationBar: BottomNavigationBar(
               selectedItemColor: ColorManager.gold,
               selectedIconTheme:
@@ -122,32 +93,8 @@ class HomeView extends StatelessWidget {
                 cubit.changeBotNavIndex(index);
               },
               items: [
-                BottomNavigationBarItem(
-                  icon: SvgPicture.asset(
-                    ImageAsset.quranIcon,
-                    width: AppSize.s20.r,
-                    height: AppSize.s20.r,
-                    colorFilter: ColorFilter.mode(
-                        currentIndex == Constants.quranIndex
-                            ? ColorManager.gold
-                            : Theme.of(context).unselectedWidgetColor,
-                        BlendMode.srcIn),
-                  ),
-                  label: AppStrings.quran.tr(),
-                ),
-                BottomNavigationBarItem(
-                  icon: SvgPicture.asset(
-                    ImageAsset.hadithIcon,
-                    width: AppSize.s20.r,
-                    height: AppSize.s20.r,
-                    colorFilter: ColorFilter.mode(
-                        currentIndex == Constants.hadithIndex
-                            ? ColorManager.gold
-                            : Theme.of(context).unselectedWidgetColor,
-                        BlendMode.srcIn),
-                  ),
-                  label: AppStrings.hadith.tr(),
-                ),
+
+
                 BottomNavigationBarItem(
                   icon: SvgPicture.asset(
                     ImageAsset.prayerIcon,
@@ -182,7 +129,7 @@ class HomeView extends StatelessWidget {
             ),
             body: Padding(
               padding: EdgeInsets.symmetric(horizontal: AppPadding.p8.w),
-              child: _viewModel.screens[currentIndex],
+              child: SafeArea(child: _viewModel.screens[currentIndex]),
             ),
           );
         },
